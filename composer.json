@@ -1,0 +1,32 @@
+{
+  "name": "robertgdev/ds-vector-polyfill",
+  "description": "Ds\\Vector wrapper with native array fallback",
+  "type": "library",
+  "license": "MIT",
+  "require": {
+    "php": ">=8.3"
+  },
+  "require-dev": {
+    "pestphp/pest": "^4.0",
+    "phpunit/phpunit": "^12.5",
+    "thecodingmachine/phpstan-safe-rule": "^1.4"
+  },
+  "suggest": {
+    "ext-ds": "For better performance with Ds\\Vector"
+  },
+  "autoload": {
+    "psr-4": {
+      "RobertGDev\\DsVectorPolyfill\\": "src/"
+    }
+  },
+  "autoload-dev": {
+    "psr-4": {
+      "RobertGDev\\DsVectorPolyfill\\Tests\\": "tests/"
+    }
+  },
+  "config": {
+    "allow-plugins": {
+      "pestphp/pest-plugin": true
+    }
+  }
+}

@@ -1,0 +1,20 @@
+includes:
+    - vendor/thecodingmachine/phpstan-safe-rule/phpstan-safe-rule.neon
+
+parameters:
+    tmpDir: .phpstan/cache
+    parallel:
+        jobSize: 20
+        maximumNumberOfProcesses: 12
+        minimumNumberOfJobsPerProcess: 3
+
+    paths:
+        - src
+
+    treatPhpDocTypesAsCertain: false
+
+    level: 9
+
+    reportUnmatchedIgnoredErrors: false
+
+    ignoreErrors:
