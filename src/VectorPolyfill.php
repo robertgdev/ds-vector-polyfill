@@ -288,6 +288,11 @@ final class VectorPolyfill implements VectorPolyfillInterface, \IteratorAggregat
         return $this->data === [];
     }
 
+    public function isExtensionAvailable(): bool
+    {
+        return $this->isVector;
+    }
+
     public function join(?string $glue = null): string
     {
         if ($this->isVector) {

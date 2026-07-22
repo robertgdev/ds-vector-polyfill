@@ -794,3 +794,12 @@ test('find with null values')
     ->with('backends')
     ->expect(fn (string $backend) => make([1, null, 3], $backend)->find(null))
     ->toBe(1);
+
+test('isExtensionAvailable returns true for vector')
+    ->expect(fn () => make([], VectorPolyfill::BACKEND_VECTOR)->isExtensionAvailable())
+    ->toBeTrue()
+    ->skip(! class_exists(\Ds\Vector::class), 'Ds\Vector extension not available');
+
+test('isExtensionAvailable returns false for array')
+    ->expect(fn () => make([], VectorPolyfill::BACKEND_ARRAY)->isExtensionAvailable())
+    ->toBeFalse();

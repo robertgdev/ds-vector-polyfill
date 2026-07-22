@@ -65,6 +65,8 @@ interface VectorPolyfillInterface
 
     public function isEmpty(): bool;
 
+    public function isExtensionAvailable(): bool;
+
     public function join(?string $glue = null): string;
 
     /**
